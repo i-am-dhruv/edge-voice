@@ -1,0 +1,6 @@
+- Initial release of Edge Voice
+- Text-to-speech studio with live word-by-word sync and tap-to-seek
+- Searchable catalog of 300+ voices with filters, favorites, and instant preview
+- Rate, pitch, and volume controls with presets persisted locally
+- MP3 audio export/sharing and synchronized SRT/WebVTT caption export
+- Light and dark themes with adaptive phone and tablet layouts

@@ -1,0 +1,13 @@
+Edge Voice is an open-source Text-to-Speech app built with Kotlin and Jetpack Compose. Convert any text into spoken audio with live word-by-word highlighting, prosody controls, voice previews, and MP3 or timed subtitle export.
+
+Features:
+* Script editor with clipboard paste, live word/character counter, and quick sample scripts
+* Live word-by-word sync reader where you can tap any word to jump playback to that timestamp
+* Interactive waveform scrubber with play, pause, resume, replay, and stop controls
+* Adjustable rate, pitch, and volume sliders with built-in presets persisted locally
+* Searchable catalog of 300+ voices with language, gender, and favorites filters plus instant preview
+* Save or share synthesized MP3 audio using Android's system picker and share sheet (no storage permission required)
+* Export synchronized SRT and WebVTT subtitles with configurable words per cue
+* Light and dark themes with adaptive layout for phones and tablets
+
+Note: Edge Voice connects to Microsoft Edge's online Text-to-Speech service to list voices and synthesize audio, so an active internet connection is required.

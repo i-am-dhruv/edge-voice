@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Edge Voice</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_voices">Voices</string>
+    <string name="nav_export">Export</string>
+
+    <!-- Status -->
+    <string name="status_ready">READY</string>
+    <string name="status_synthesizing">SYNTHESIZING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_completed">COMPLETE</string>
+    <string name="status_error">ERROR</string>
+
+    <!-- Studio -->
+    <string name="studio_script_label">SCRIPT</string>
+    <string name="studio_edit_mode">Edit</string>
+    <string name="studio_sync_mode">Sync</string>
+    <string name="studio_word_char_count">%1$dW · %2$dC</string>
+    <string name="studio_script_placeholder">Write or paste text to read aloud…</string>
+    <string name="studio_clear">Clear</string>
+    <string name="studio_paste">Paste</string>
+    <string name="studio_inspector_title">PROSODY</string>
+    <string name="studio_rate_label">RATE</string>
+    <string name="studio_pitch_label">PITCH</string>
+    <string name="studio_volume_label">VOLUME</string>
+    <string name="studio_reset_prosody">Reset</string>
+    <string name="studio_speak">Speak</string>
+    <string name="studio_pause">Pause</string>
+    <string name="studio_resume">Resume</string>
+    <string name="studio_stop">Stop</string>
+    <string name="studio_replay">Replay</string>
+    <string name="studio_change_voice">Change voice</string>
+    <string name="studio_toggle_theme">Toggle light or dark theme</string>
+    <string name="studio_tap_word_hint">Tap any word to seek playback</string>
+
+    <!-- Voices -->
+    <string name="voices_search_placeholder">Search voices, locales, or styles…</string>
+    <string name="voices_loading">Loading voices…</string>
+    <string name="voices_retry">Retry</string>
+    <string name="voices_refresh">Refresh voices</string>
+    <string name="voices_empty_title">No matching voices</string>
+    <string name="voices_empty_subtitle">Try clearing filters or searching another language.</string>
+    <string name="voices_preview">Preview voice</string>
+    <string name="voices_favorite">Toggle favorite voice</string>
+    <string name="voices_filter_favorites">Saved</string>
+    <string name="voices_gender_all">Any</string>
+    <string name="voices_gender_female">Female</string>
+    <string name="voices_gender_male">Male</string>
+    <string name="voices_count">%1$d VOICES</string>
+
+    <!-- Export -->
+    <string name="export_empty_title">No audio yet</string>
+    <string name="export_empty_subtitle">Synthesize speech in Studio to export MP3 audio and timed SRT or WebVTT captions.</string>
+    <string name="export_go_to_studio">Open Studio</string>
+    <string name="export_audio_section">AUDIO OUTPUT</string>
+    <string name="export_audio_badge">MP3 · 24KHZ</string>
+    <string name="export_metric_duration">DURATION</string>
+    <string name="export_metric_size">SIZE</string>
+    <string name="export_metric_latency">LATENCY</string>
+    <string name="export_captions_section">CAPTIONS</string>
+    <string name="export_save_mp3">Save MP3</string>
+    <string name="export_share_mp3">Share MP3</string>
+    <string name="export_copy_captions">Copy</string>
+    <string name="export_save_captions">Save File</string>
+    <string name="export_words_per_cue">Words / cue</string>
+    <string name="export_copied_message">Captions copied to clipboard</string>
+    <string name="export_mp3_saved">MP3 audio saved.</string>
+    <string name="export_mp3_save_error">Could not save MP3 file.</string>
+    <string name="export_captions_saved">Captions file saved.</string>
+    <string name="export_captions_save_error">Could not save captions file.</string>
+    <string name="export_no_captions_to_save">No captions available to save.</string>
+    <string name="export_share_chooser">Share Edge Voice Audio</string>
+    <string name="export_share_error">Unable to open share sheet.</string>
+    <string name="export_no_captions">No word timestamps available for this clip.</string>
+
+    <!-- Errors -->
+    <string name="error_empty_script">Enter some text to synthesize speech.</string>
+    <string name="error_tts_network">Network error while contacting Edge TTS. Check your connection and retry.</string>
+    <string name="error_tts_auth">Edge TTS rejected the session (HTTP %1$d). Please retry.</string>
+    <string name="error_tts_no_audio">No audio received. Check your text or try another voice.</string>
+    <string name="error_tts_protocol">Unexpected response from Edge TTS. Please try again.</string>
+    <string name="error_tts_generic">Synthesis failed. Please retry.</string>
+</resources>
